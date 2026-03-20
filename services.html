@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Interactive Navigation Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <i class="fas fa-compass"></i>
+                    <span>Navigation</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">
+                        <i class="fas fa-user"></i>
+                        <span>About</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="services.html" class="nav-link active">
+                        <i class="fas fa-cogs"></i>
+                        <span>Services</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="portfolio.html" class="nav-link">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Portfolio</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <main class="main-content">
+        <section class="hero services-hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Our Services</h1>
+                <p class="hero-description">
+                    Discover the comprehensive range of services we offer, from custom navigation 
+                    design to full website development with interactive features.
+                </p>
+                <div class="services-cta">
+                    <button class="cta-button" onclick="scrollToSection('service-offerings')">
+                        View Offerings
+                    </button>
+                    <button class="cta-button secondary" onclick="scrollToSection('pricing')">
+                        Pricing Plans
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+            </div>
+        </section>
+        <section id="service-offerings" class="services-section">
+            <div class="container">
+                <h2 class="section-title">What We Offer</h2>
+                <div class="services-grid">
+                    <div class="service-card featured">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-compass"></i>
+                            </div>
+                            <div class="service-badge">Most Popular</div>
+                        </div>
+                        <h3>Interactive Navigation</h3>
+                        <p>Custom navigation menus with scroll-based color changes, hover effects, and responsive design for all devices.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Scroll-based color transitions</li>
+                            <li><i class="fas fa-check"></i> Smooth hover animations</li>
+                            <li><i class="fas fa-check"></i> Mobile-first responsive design</li>
+                            <li><i class="fas fa-check"></i> Cross-browser compatibility</li>
+                        </ul>
+                        <div class="service-price">Starting at ₹299</div>
+                        <button class="service-cta">Get Started</button>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>Modern, user-friendly interface design with focus on accessibility and user experience best practices.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Custom design systems</li>
+                            <li><i class="fas fa-check"></i> Accessibility compliance</li>
+                            <li><i class="fas fa-check"></i> Mobile optimization</li>
+                            <li><i class="fas fa-check"></i> Brand consistency</li>
+                        </ul>
+                        <div class="service-price">Starting at ₹499</div>
+                        <button class="service-cta">Get Started</button>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                        </div>
+                        <h3>Frontend Development</h3>
+                        <p>Professional frontend development using modern technologies and best practices for optimal performance.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> HTML5 & CSS3</li>
+                            <li><i class="fas fa-check"></i> Vanilla JavaScript</li>
+                            <li><i class="fas fa-check"></i> Performance optimization</li>
+                            <li><i class="fas fa-check"></i> SEO optimization</li>
+                        </ul>
+                        <div class="service-price">Starting at ₹799</div>
+                        <button class="service-cta">Get Started</button>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                        </div>
+                        <h3>Performance Audit</h3>
+                        <p>Comprehensive analysis and optimization of your website's performance, speed, and user experience.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Speed optimization</li>
+                            <li><i class="fas fa-check"></i> Core Web Vitals</li>
+                            <li><i class="fas fa-check"></i> Code minification</li>
+                            <li><i class="fas fa-check"></i> Analytics setup</li>
+                        </ul>
+                        <div class="service-price">Starting at ₹199</div>
+                        <button class="service-cta">Get Started</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <h2 class="section-title">Pricing Plans</h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Starter</h3>
+                            <div class="pricing-price">₹299</div>
+                            <div class="pricing-period">one-time</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Basic navigation menu</li>
+                            <li><i class="fas fa-check"></i> Scroll-based colors</li>
+                            <li><i class="fas fa-check"></i> Mobile responsive</li>
+                            <li><i class="fas fa-check"></i> 1 page implementation</li>
+                            <li><i class="fas fa-check"></i> Email support</li>
+                        </ul>
+                        <button class="pricing-cta">Choose Plan</button>
+                    </div>
+                    
+                    <div class="pricing-card popular">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Professional</h3>
+                            <div class="pricing-price">₹599</div>
+                            <div class="pricing-period">one-time</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Advanced navigation</li>
+                            <li><i class="fas fa-check"></i> Custom animations</li>
+                            <li><i class="fas fa-check"></i> Multi-page setup</li>
+                            <li><i class="fas fa-check"></i> Priority support</li>
+                            <li><i class="fas fa-check"></i> 30-day updates</li>
+                        </ul>
+                        <button class="pricing-cta">Choose Plan</button>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Enterprise</h3>
+                            <div class="pricing-price">₹999</div>
+                            <div class="pricing-period">one-time</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Custom design</li>
+                            <li><i class="fas fa-check"></i> Advanced interactions</li>
+                            <li><i class="fas fa-check"></i> Full website integration</li>
+                            <li><i class="fas fa-check"></i> Dedicated support</li>
+                            <li><i class="fas fa-check"></i> Lifetime updates</li>
+                        </ul>
+                        <button class="pricing-cta">Choose Plan</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Interactive Navigation Menu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/navigation.js"></script>
+</body>
+</html>

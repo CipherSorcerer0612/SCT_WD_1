@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Interactive Navigation Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <i class="fas fa-compass"></i>
+                    <span>Navigation</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">
+                        <i class="fas fa-user"></i>
+                        <span>About</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="services.html" class="nav-link">
+                        <i class="fas fa-cogs"></i>
+                        <span>Services</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="portfolio.html" class="nav-link active">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Portfolio</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <main class="main-content">
+        <section class="hero portfolio-hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Our Portfolio</h1>
+                <p class="hero-description">
+                    Explore our collection of interactive navigation menus and web projects 
+                    that showcase our expertise in creating engaging user experiences.
+                </p>
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="navigation">Navigation</button>
+                    <button class="filter-btn" data-filter="ui">UI/UX</button>
+                    <button class="filter-btn" data-filter="responsive">Responsive</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-icon">
+                    <i class="fas fa-images"></i>
+                </div>
+            </div>
+        </section>
+        <section class="portfolio-section">
+            <div class="container">
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <div class="portfolio-item" data-category="navigation">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="fas fa-compass"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3>Modern Navigation</h3>
+                                    <p>Scroll-based color changing navigation with smooth animations</p>
+                                    <button class="portfolio-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Interactive Navigation</h4>
+                            <p>Advanced navigation system</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Navigation</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="ui">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder gradient-1">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3>Color Schemes</h3>
+                                    <p>Dynamic color palettes that adapt to user interactions</p>
+                                    <button class="portfolio-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Dynamic Colors</h4>
+                            <p>Adaptive color schemes</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="responsive">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder gradient-2">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3>Responsive Design</h3>
+                                    <p>Perfect navigation experience across all devices and screen sizes</p>
+                                    <button class="portfolio-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Mobile First</h4>
+                            <p>Device-optimized navigation</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Responsive</span>
+                                <span class="tag">Mobile</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="navigation">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder gradient-3">
+                                <i class="fas fa-hand-pointer"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3>Hover Effects</h3>
+                                    <p>Smooth hover animations with ripple effects and transitions</p>
+                                    <button class="portfolio-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Interactive Hover</h4>
+                            <p>Advanced hover animations</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Navigation</span>
+                                <span class="tag">Animation</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="ui">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder gradient-4">
+                                <i class="fas fa-universal-access"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3>Accessibility</h3>
+                                    <p>WCAG compliant navigation with screen reader support</p>
+                                    <button class="portfolio-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Accessible Design</h4>
+                            <p>WCAG compliance</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">A11y</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="responsive">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder gradient-5">
+                                <i class="fas fa-bars"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3>Mobile Menu</h3>
+                                    <p>Hamburger menu transforms for mobile with smooth animations</p>
+                                    <button class="portfolio-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Mobile Navigation</h4>
+                            <p>Touch-friendly interface</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Responsive</span>
+                                <span class="tag">Touch</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Interactive Navigation Menu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/navigation.js"></script>
+</body>
+</html>
